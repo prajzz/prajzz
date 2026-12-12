@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**prajzz/prajzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Prajwal 👋
 
-Here are some ideas to get you started:
+🎓 Information Science and Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Python, Artificial Intelligence, Machine Learning and Software Development.
+
+ Technical Skills
+- Languages: Python, Java, C
+- AI/ML: Generative AI, Machine Learning
+- Tools: Git, GitHub, Streamlit, Postman, Jira
+
+ Projects
+- AI Resume Analyzer – AI-powered resume analysis and feedback.
+- Smart Timetable Generator – Automated timetable generation.
+- Digital Twin Urban Infrastructure – Engineering research project.
+
+
+ Currently Learning
+- AI/ML Engineering
+- Data Structures and Algorithms
+- Backend Development
+
+📫 GitHub: https://github.com/prajzz
