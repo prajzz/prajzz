@@ -22,3 +22,4 @@ Hi, I'm Prajwal 👋
 - Backend Development
 
 📫 GitHub: https://github.com/prajzz
+[![ViewSkill GitHub Score](https://viewskill.com/api/badge/prajzz)](https://viewskill.com/dev/prajzz?utm_source=badge&utm_medium=readme)
