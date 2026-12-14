@@ -8,7 +8,7 @@ Hi, I'm Prajwal 👋
  Technical Skills
 - Languages: Python, Java, C
 - AI/ML: Generative AI, Machine Learning
-- Tools: Git, GitHub, Streamlit, Postman, Jira
+- Tools: Git, GitHub, Streamlit, Jira
 
  Projects
 - AI Resume Analyzer – AI-powered resume analysis and feedback.
@@ -23,3 +23,4 @@ Hi, I'm Prajwal 👋
 
 📫 GitHub: https://github.com/prajzz
 [![ViewSkill GitHub Score](https://viewskill.com/api/badge/prajzz)](https://viewskill.com/dev/prajzz?utm_source=badge&utm_medium=readme)
+
